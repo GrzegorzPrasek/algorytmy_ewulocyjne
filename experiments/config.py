@@ -3,8 +3,8 @@
 # Wymiary
 DIMENSIONS = [10, 30]
 
-# Funkcje CEC 2017: f1–f30
-CEC_FUNCTIONS = list(range(1, 31))
+# Funkcje CEC 2017: f1–f30 (f2 zdeprecjonowana — niestabilna)
+CEC_FUNCTIONS = [i for i in range(1, 31) if i != 2]
 
 # Liczba niezależnych powtórzeń
 N_RUNS = 30
