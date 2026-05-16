@@ -1,0 +1,3 @@
+# Pliki wynikowe — nie commitować dużych plików
+*.csv
+*.json
