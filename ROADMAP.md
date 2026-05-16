@@ -257,22 +257,4 @@
 
 ### ✅ Checkpoint 8
 > Bundle działa na Linux. PDF poprawnie nazwany. Gotowi do prezentacji.
-
----
-
-## Kluczowe terminy
-
-| Co | Kiedy | Etapy do zrealizowania |
-|---|---|---|
-| Prezentacja wyników cząstkowych | **28.05.2026** | Etapy 0–5 (minimum), najlepiej 0–6 |
-| Dokumentacja końcowa + kod | **11.06.2026** | Etapy 0–8 kompletne |
-| Prezentacja końcowa | ≤ 7 dni po złożeniu | Etap 8.4 |
-
-## Sugerowany harmonogram tygodniowy
-
-| Tydzień | Daty | Etapy |
-|---|---|---|
-| 1 | 16–22.05 | Etap 0 + Etap 1 |
-| 2 | 23–28.05 | Etap 2 + Etap 3 + Etap 4 (→ prezentacja cząstkowa 28.05) |
-| 3 | 29.05–04.06 | Etap 5 + Etap 6 |
-| 4 | 05–11.06 | Etap 7 + Etap 8 (→ oddanie 11.06) |
+|
